@@ -1,0 +1,8 @@
+﻿target/
+uploads/
+.idea/
+*.iml
+.env
+.env.*
+!.env.example
+*.backup
